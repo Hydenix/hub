@@ -1,6 +1,6 @@
 # hydenix-hub
 
-An optional [hydenix](https://github.com/ClementBobin/hydenix) extension for
+An optional [hydenix](https://github.com/Hydenix/shell) extension for
 [HyDE-Project/hub](https://github.com/HyDE-Project/hub): HyDE hub: optional shaders, btop, waybar modules, k9s and zenquotes.
 
 The upstream source is not copied here. It is downloaded at the revision pinned in
@@ -16,7 +16,7 @@ Nothing is enabled by default. Add the module to your Home Manager config and sw
 
 ```nix
 # flake.nix (tack: add `hydenix-hub` to your .tack/pins.toml)
-inputs.hydenix-hub.url = "github:ClementBobin/hydenix-hub";
+inputs.hydenix-hub.url = "github:Hydenix/hub";
 
 # home-manager
 imports = [ inputs.hydenix-hub.homeModules.default ];
