@@ -97,6 +97,5 @@ in
 {
   flake = {
     modules.homeManager.hub = module;
-    homeModules.default = module;
   };
 }
